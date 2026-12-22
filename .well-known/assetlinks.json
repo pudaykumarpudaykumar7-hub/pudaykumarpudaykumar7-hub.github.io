@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.uvms.dukaankhata.app",
+      "sha256_cert_fingerprints": [
+        "37:CA:48:34:23:71:73:82:38:9E:22:0A:0B:CF:D0:5E:C4:29:F9:16:E3:B6:95:D8:D1:2E:9D:05:57:05:7E:F3"
+      ]
+    }
+  }
+]
